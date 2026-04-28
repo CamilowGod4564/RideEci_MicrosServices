@@ -1,13 +1,13 @@
-package edu.dosw.microservicios.RideEci_MicrosServices;
+package edu.dosw.ms.RS_Vehicles;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class RideEciMicrosServicesApplication {
+public class RsVehiclesApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(RideEciMicrosServicesApplication.class, args);
+		SpringApplication.run(RsVehiclesApplication.class, args);
 	}
 
 }
